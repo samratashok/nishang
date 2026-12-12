@@ -17,7 +17,7 @@ if(!$PSScriptRoot)
 if ($PSVersionTable.PSVersion.Major -eq 2)
 {
     #Code stolen from here https://github.com/mattifestation/PowerSploit
-    Get-ChildItem -Recurse $PSScriptRoot *.ps1  | Where-Object {($_.Name -ne 'Keylogger.ps1'-or $_.Name -ne 'Invoke-Prasadhak.ps1' -or $_.Name -ne 'Get-WebCredentials.ps1')} | ForEach-Object  {Import-Module $_.FullName -DisableNameChecking}
+    Get-ChildItem -Recurse $PSScriptRoot *.ps1  | Where-Object {($_.Name -ne 'Keylogger.ps1') -and ($_.Name -ne 'Invoke-Prasadhak.ps1') -and ($_.Name -ne 'Get-WebCredentials.ps1')} | ForEach-Object  {Import-Module $_.FullName -DisableNameChecking}
 }
 else
 {
